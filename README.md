@@ -47,5 +47,7 @@ aws deploy create-deployment \
 ```
 
 ## 📸 Deployment Evidence
-![Deployment Evidence 1](images/Screenshot%202026-06-14%20at%2000.05.42.png)
-![Deployment Evidence 2](images/Screenshot%202026-06-14%20at%2000.06.19.png)
+<img width="1160" height="165" alt="Screenshot 2026-06-14 at 00 05 42" src="https://github.com/user-attachments/assets/e397f8f9-02df-4cb1-a5c4-e2ebcba9d0cf" />
+<img width="1512" height="386" alt="Screenshot 2026-06-14 at 00 06 19" src="https://github.com/user-attachments/assets/2db7b1bf-d2ca-4da6-8257-6801a04187c6" />
+
+
